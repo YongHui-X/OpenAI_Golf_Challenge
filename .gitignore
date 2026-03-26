@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.DS_Store
+.mypy_cache/
+parameter-golf/data/tokenizers
+parameter-golf/data/datasets
+parameter-golf/data/manifest.json
+parameter-golf/data/docs_selected.jsonl
+parameter-golf/logs/
