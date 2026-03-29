@@ -52,3 +52,15 @@ Submissions must be made via Pull Request to the `openai/parameter-golf` reposit
 ## 7. Timeline
 - **Start Date:** March 18th, 2026.
 - **End Date:** April 30th, 2026.
+
+## 8. Layman's Guide (The '11-Year-Old' Explainer)
+To ensure the project remains accessible, every technical feature is explained here in simple terms:
+
+- **Architectural Scaling (Adding Layers)**: "We're making the AI's brain 'taller' by adding more layers of neurons. This helps it understand more complex patterns in language."
+- **Int4/Int8 Quantization**: "Think of this as writing the AI's memories in a super-tiny font. It's a bit harder to read, but it lets us fit a much bigger brain into our 16MB suitcase."
+- **U-Net Skip Connections**: "We're adding secret shortcuts between the top and bottom of the AI's brain. This lets important information skip the middle and get to where it's needed faster."
+- **LoRA TTT (Test-Time Training)**: "Before the AI starts the real test, we give it a few seconds to 'warm up' and practice on the first few sentences. This makes it much smarter for the rest of the test."
+- **Trigram/Bigram Hashing**: "The AI usually looks at words one by one. This gives it a 'cheat sheet' for common two or three-word groups, so it doesn't have to work as hard to guess the next word."
+- **Muon Optimizer**: "Muon is like a special coach that keeps the AI's thoughts organized. Instead of letting the neurons get messy and repetitive, it makes sure every neuron is doing something unique and useful."
+- **SmearGate**: "This is like a 'memory smudge' that helps the AI remember the very last word it saw while it's looking at the current one, so it doesn't lose its train of thought."
+- **Stochastic Weight Averaging (SWA)**: "Instead of just taking the AI's final form, we average its best versions from the end of training. It's like combining the wisdom of the AI from different days to make it more reliable."

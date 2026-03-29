@@ -1,0 +1,8 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\johnn\\OneDrive - National University of Singapore\\Latest personal projects\\OpenAI_Golf_Challenge\\parameter-golf\\.venv\\Scripts\\python.exe",
+    "python.analysis.extraPaths": [
+        "C:\\Users\\johnn\\OneDrive - National University of Singapore\\Latest personal projects\\OpenAI_Golf_Challenge\\parameter-golf\\.venv\\Lib\\site-packages"
+    ],
+    "python.analysis.typeCheckingMode": "basic",
+    "python.terminal.activateEnvInCurrentTerminal": true
+}
